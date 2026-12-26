@@ -4,7 +4,7 @@ go 1.26.12
 
 require (
 	github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851
-	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/ginkgo/v2 v2.40.3
 	github.com/onsi/gomega v1.47.2
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
